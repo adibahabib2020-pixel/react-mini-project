@@ -1,0 +1,221 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1d2939;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a { text-decoration: none; }
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5eaf2;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.navbar {
+  width: min(1100px, 92%);
+  min-height: 68px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.brand {
+  color: #173f70;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.nav-links { display: flex; gap: 8px; }
+
+.nav-link {
+  color: #526174;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #15549a;
+  background: #eaf2fc;
+}
+
+.container {
+  width: min(1000px, 90%);
+  margin: 0 auto;
+  padding: 54px 0 80px;
+}
+
+.hero {
+  max-width: 720px;
+  margin: 55px auto;
+  padding: 48px 28px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(28, 54, 85, 0.06);
+}
+
+.eyebrow {
+  color: #2871b9;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+h1 {
+  color: #173f70;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
+  margin: 12px 0;
+}
+
+.hero-text, .muted {
+  color: #66758a;
+  line-height: 1.7;
+}
+
+.hero-text { max-width: 540px; margin: 18px auto; }
+
+.home-stat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0;
+  color: #53657a;
+}
+
+.stat-number {
+  color: #173f70;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.button {
+  display: inline-block;
+  background: #175a9e;
+  color: white;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover { background: #104577; }
+.small-button { padding: 9px 12px; font-size: 0.88rem; }
+
+.page-heading { margin-bottom: 26px; }
+.page-heading h1 { font-size: 2.4rem; }
+
+.search-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #34465c;
+}
+
+.search-input {
+  display: block;
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  color: #1d2939;
+  font: inherit;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #2871b9;
+  box-shadow: 0 0 0 3px rgba(40, 113, 185, 0.12);
+}
+
+.count-line { color: #66758a; font-size: 0.92rem; margin: 16px 0 20px; }
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.item-card {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+}
+
+.book-icon, .details-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #eaf2fc;
+  font-size: 1.8rem;
+}
+
+.card-content h2 { color: #173f70; font-size: 1.12rem; margin: 5px 0; }
+.card-content .muted { margin: 4px 0 14px; font-size: 0.9rem; }
+.category { color: #2871b9; font-size: 0.82rem; font-weight: 700; margin: 0; }
+
+.details-card, .about-card, .empty-message {
+  max-width: 680px;
+  margin: 25px auto;
+  padding: 34px;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(28, 54, 85, 0.05);
+}
+
+.details-icon { margin-bottom: 20px; }
+.details-card h1, .about-card h1, .empty-message h1 { font-size: 2rem; }
+.details-list {
+  margin: 24px 0;
+  padding: 14px 18px;
+  background: #f5f7fb;
+  border-radius: 10px;
+  line-height: 1.8;
+}
+.details-list p { margin: 6px 0; }
+.about-details {
+  padding: 14px 18px;
+  background: #f5f7fb;
+  border-radius: 10px;
+  line-height: 1.8;
+}
+.empty-message { text-align: center; }
+.empty-message p { color: #66758a; }
+
+@media (max-width: 600px) {
+  .navbar { min-height: 62px; }
+  .brand { font-size: 1rem; }
+  .nav-links { gap: 0; }
+  .nav-link { padding: 9px 8px; font-size: 0.86rem; }
+  .container { width: 92%; padding-top: 32px; }
+  .hero { margin: 20px auto; padding: 36px 18px; }
+  .item-grid { grid-template-columns: 1fr; }
+  .item-card { padding: 16px; }
+  .details-card, .about-card, .empty-message { padding: 24px 18px; }
+}
